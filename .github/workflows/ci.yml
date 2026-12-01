@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: DeterminateSystems/determinate-nix-action@v3.24.1
+      - uses: DeterminateSystems/determinate-nix-action@v3.24.3
 
       # Evaluates the module on a small test system by building winchain.efi the module would install
       - run: nix flake check -L
