@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["local>ByteZ1337/renovate", "local>ByteZ1337/renovate:automerge"]
+  "extends": ["local>ByteZ1337/renovate", "local>ByteZ1337/renovate:automerge"],
+  "packageRules": [
+    {
+      "description": "Required Locks check verifies branch and age",
+      "matchDepTypes": ["flake-input"],
+      "automerge": true
+    }
+  ]
 }
