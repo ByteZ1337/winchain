@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'bytez1337/renovate@v1.1.0'
-        - 'determinatesystems/determinate-nix-action@v3.24.3'
+        - 'determinatesystems/determinate-nix-action@v3.25.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -33,8 +33,20 @@ dependencies:
         repo_id: 983748827
         uses:
             - 'determinatesystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590'
+    'determinatesystems/determinate-nix-action@v3.25.0':
+        ref: 'v3.25.0'
+        commit: 'sha1-cd3e3d6d91e9e7ba9b416a3ad5e5ea1fbc2c072f'
+        owner_id: 80991770
+        repo_id: 983748827
+        uses:
+            - 'determinatesystems/nix-installer-action@c8249a3f7a40404c74628cf4686960563414c544'
     'determinatesystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590':
         ref: 'main'
         commit: 'sha1-2559b44fed7d4fc978e8dd0e379661afb8b73590'
+        owner_id: 80991770
+        repo_id: 588678074
+    'determinatesystems/nix-installer-action@c8249a3f7a40404c74628cf4686960563414c544':
+        ref: 'main'
+        commit: 'sha1-c8249a3f7a40404c74628cf4686960563414c544'
         owner_id: 80991770
         repo_id: 588678074
